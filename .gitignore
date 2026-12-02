@@ -1,0 +1,6 @@
+node_modules
+dist
+bns.txt
+bns_raw.txt
+*.log
+.DS_Store

@@ -1,0 +1,135 @@
+[
+ {
+  "number": 1,
+  "title": "PRELIMINARY",
+  "sectionStart": 1,
+  "sectionEnd": 3,
+  "sectionCount": 3
+ },
+ {
+  "number": 2,
+  "title": "OF PUNISHMENTS",
+  "sectionStart": 4,
+  "sectionEnd": 13,
+  "sectionCount": 10
+ },
+ {
+  "number": 3,
+  "title": "GENERAL EXCEPTIONS",
+  "sectionStart": 14,
+  "sectionEnd": 44,
+  "sectionCount": 31
+ },
+ {
+  "number": 4,
+  "title": "OF ABETMENT, CRIMINAL CONSPIRACY AND ATTEMPT",
+  "sectionStart": 45,
+  "sectionEnd": 62,
+  "sectionCount": 18
+ },
+ {
+  "number": 5,
+  "title": "OF OFFENCES AGAINST WOMAN AND CHILDREN",
+  "sectionStart": 63,
+  "sectionEnd": 97,
+  "sectionCount": 35
+ },
+ {
+  "number": 6,
+  "title": "OF OFFENCES AFFECTING THE HUMAN BODY",
+  "sectionStart": 98,
+  "sectionEnd": 144,
+  "sectionCount": 47
+ },
+ {
+  "number": 7,
+  "title": "OF OFFENCES AGAINST THE STATE",
+  "sectionStart": 145,
+  "sectionEnd": 156,
+  "sectionCount": 12
+ },
+ {
+  "number": 8,
+  "title": "OF OFFENCES RELATING TO THE ARMY, NAVY AND AIR FORCE",
+  "sectionStart": 157,
+  "sectionEnd": 166,
+  "sectionCount": 10
+ },
+ {
+  "number": 9,
+  "title": "OF OFFENCES RELATING TO ELECTIONS",
+  "sectionStart": 167,
+  "sectionEnd": 175,
+  "sectionCount": 9
+ },
+ {
+  "number": 10,
+  "title": "OF OFFENCES RELATING TO COIN, CURRENCY NOTES, BANK NOTES, AND GOVERNMENT STAMPS",
+  "sectionStart": 176,
+  "sectionEnd": 186,
+  "sectionCount": 11
+ },
+ {
+  "number": 11,
+  "title": "OF OFFENCES AGAINST THE PUBLIC TRANQUILLITY",
+  "sectionStart": 187,
+  "sectionEnd": 195,
+  "sectionCount": 9
+ },
+ {
+  "number": 12,
+  "title": "OF OFFENCES BY OR RELATING TO PUBLIC SERVANTS",
+  "sectionStart": 196,
+  "sectionEnd": 203,
+  "sectionCount": 8
+ },
+ {
+  "number": 13,
+  "title": "OF CONTEMPTS OF THE LAWFUL AUTHORITY OF PUBLIC SERVANTS",
+  "sectionStart": 204,
+  "sectionEnd": 224,
+  "sectionCount": 21
+ },
+ {
+  "number": 14,
+  "title": "OF FALSE EVIDENCEAND OFFENCES AGAINST PUBLIC JUSTICE",
+  "sectionStart": 225,
+  "sectionEnd": 267,
+  "sectionCount": 43
+ },
+ {
+  "number": 15,
+  "title": "OF OFFENCES AFFECTING THE PUBLIC HEALTH, SAFETY, CONVENIENCE, DECENCY AND MORALS",
+  "sectionStart": 268,
+  "sectionEnd": 295,
+  "sectionCount": 28
+ },
+ {
+  "number": 16,
+  "title": "OF OFFENCES RELATING TO RELIGION",
+  "sectionStart": 296,
+  "sectionEnd": 300,
+  "sectionCount": 5
+ },
+ {
+  "number": 17,
+  "title": "OF OFFENCES AGAINST PROPERTY",
+  "sectionStart": 301,
+  "sectionEnd": 332,
+  "sectionCount": 32
+ },
+ {
+  "number": 18,
+  "title": "OF OFFENCES RELATING TO DOCUMENTS AND TO PROPERTY MARKS",
+  "sectionStart": 333,
+  "sectionEnd": 348,
+  "sectionCount": 16
+ },
+ {
+  "number": 19,
+  "title": "OF CRIMINAL INTIMIDATION, INSULT, ANNOYANCE, DEFAMATION, ETC.",
+  "sectionStart": 349,
+  "sectionEnd": 356,
+  "sectionCount": 8
+ }
+]
